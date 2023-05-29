@@ -1,6 +1,8 @@
 ## 1. MENÚ PRINCIPAL
 
 EL programa tiene un menú principal que da la opción al usuario de escoger entre el modo incógnito y el modo usuario:
+
+
     
 **Modo incógnito:** 
 
