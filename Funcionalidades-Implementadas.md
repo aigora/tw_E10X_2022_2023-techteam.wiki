@@ -1,4 +1,4 @@
-## 1. MENÚ PRINCIPAL
+## 1. Menú principal
 
 EL programa tiene un menú principal que da la opción al usuario de escoger entre el modo incógnito y el modo usuario:
 
@@ -81,7 +81,7 @@ EL programa tiene un menú principal que da la opción al usuario de escoger ent
 
        
 
-## 2. GUÍA DE UTILIZACIÓN DEL PROGRAMA
+## 2. Guía de utilización del programa
 
  1)Ejecuta el programa y selecciona el modo que desees (usuario o incógnito);
 
@@ -96,7 +96,7 @@ EL programa tiene un menú principal que da la opción al usuario de escoger ent
 
 
 
-## 3. EXPLICACIÓN DE LAS FUNCIONES IMPLEMENTADAS
+## 3. Explicación de las funciones implementadas
 
    El programa cuenta con las siguientes funciones implementadas
 
@@ -124,7 +124,7 @@ EL programa tiene un menú principal que da la opción al usuario de escoger ent
    `contrasenaCorrecta(char contrasena[])`: verifica si la contraseña cumple con las condiciones necesarias.
 
 
-## 4. FICHEROS UTILIZADOS 
+## 4. Ficheros utilizados 
 
    -`nombreArchivo.txt`: archivo de texto que almacena los datos de los usuarios que se registran; cada línea del archivo contiene el nombre de 
                              usuario y la contraseña.
