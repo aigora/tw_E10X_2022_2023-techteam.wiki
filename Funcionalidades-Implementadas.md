@@ -2,6 +2,8 @@
 
 EL programa tiene un menú principal que da la opción al usuario de escoger entre el modo incógnito y el modo usuario:
 
+![](https://github.com/valeriaarango/imagenes/blob/main/Captura%20de%20pantalla%20(1).png)
+
 
     
 **Modo incógnito:** 
