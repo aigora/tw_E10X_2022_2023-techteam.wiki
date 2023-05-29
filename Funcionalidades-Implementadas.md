@@ -2,7 +2,7 @@
 
 EL programa tiene un menú principal que da la opción al usuario de escoger entre el modo incógnito y el modo usuario:
     
-    # MODO INCÓGNITO:
+**Modo incógnito:** 
 
     En este modo, el usuario tiene capacidad de acceder a funciones básicas sin tener que iniciar sesión o crear una nueva cuenta; las funcionalidades 
     disponibles en este modo son:
@@ -36,7 +36,7 @@ EL programa tiene un menú principal que da la opción al usuario de escoger ent
         scanf(" %c", &eleccion);
         switch (eleccion)`
   
-    # MODO USUARIO: 
+ **Modo usuario:** 
     En este modo el usuario, puede iniciar sesión o crear una cuenta (con la capacidad de volver a la última pantalla o salir al menú principal);una vez 
     que se ha iniciado sesión, se tiene acceso a funciones adicionales, como:
 
