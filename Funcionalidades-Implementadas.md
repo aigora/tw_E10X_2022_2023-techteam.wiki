@@ -19,7 +19,14 @@ EL programa tiene un menú principal que da la opción al usuario de escoger ent
 
    AQUÍ debajo, se encuentra parte del código que ofrece al usuario escoger qué operación desea realizar:
 
-     `int sesionIncognito() {
+     `#include <stdio.h>
+      #include <string.h>
+      #include <float.h>
+
+      #include "estructuras_de_datos.h"
+      #include "sesion_incognito.h"
+
+      int sesionIncognito() {
 
     printf("\nHas elegido el modo incognito.\n");
     printf("Tienes un accesso solo al menu incognito y no puedes guaardar calculaciones.\n");
