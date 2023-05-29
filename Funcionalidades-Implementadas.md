@@ -1,8 +1,8 @@
-1. MENÚ PRINCIPAL
+## 1. MENÚ PRINCIPAL
 
 EL programa tiene un menú principal que da la opción al usuario de escoger entre el modo incógnito y el modo usuario:
     
-    +MODO INCÓGNITO:
+    # MODO INCÓGNITO:
 
     En este modo, el usuario tiene capacidad de acceder a funciones básicas sin tener que iniciar sesión o crear una nueva cuenta; las funcionalidades 
     disponibles en este modo son:
@@ -36,7 +36,7 @@ EL programa tiene un menú principal que da la opción al usuario de escoger ent
         scanf(" %c", &eleccion);
         switch (eleccion)`
   
-    +MODO USUARIO: 
+    # MODO USUARIO: 
     En este modo el usuario, puede iniciar sesión o crear una cuenta (con la capacidad de volver a la última pantalla o salir al menú principal);una vez 
     que se ha iniciado sesión, se tiene acceso a funciones adicionales, como:
 
@@ -77,7 +77,7 @@ EL programa tiene un menú principal que da la opción al usuario de escoger ent
 
        
 
-2. GUÍA DE UTILIZACIÓN DEL PROGRAMA
+## 2. GUÍA DE UTILIZACIÓN DEL PROGRAMA
 
       (1)Ejecuta el programa y selecciona el modo que desees (usuario o incógnito);
 
@@ -92,7 +92,7 @@ EL programa tiene un menú principal que da la opción al usuario de escoger ent
 
 
 
-3. EXPLICACIÓN DE LAS FUNCIONES IMPLEMENTADAS
+## 3. EXPLICACIÓN DE LAS FUNCIONES IMPLEMENTADAS
 
    El programa cuenta con las siguientes funciones implementadas
 
@@ -120,7 +120,7 @@ EL programa tiene un menú principal que da la opción al usuario de escoger ent
       `contrasenaCorrecta(char contrasena[])`: verifica si la contraseña cumple con las condiciones necesarias.
 
 
-4. FICHEROS UTILIZADOS 
+## 4. FICHEROS UTILIZADOS 
 
       -`nombreArchivo.txt`: archivo de texto que almacena los datos de los usuarios que se registran; cada línea del archivo contiene el nombre de 
                              usuario y la contraseña.
